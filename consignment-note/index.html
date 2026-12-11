@@ -56,6 +56,8 @@
   </script>
   <link rel="icon" href="assets/favicon-32x32.png">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="/consignment-note/lp-language.css">
+  <script src="/consignment-note/lp-language.js" defer></script>
   <script src="motion.js" defer></script>
 </head>
 <body>
@@ -71,10 +73,14 @@
         <a class="nav-workflow" href="#workflow">使い方</a>
         <a href="#plans">料金</a>
         <a href="#faq">よくある質問</a>
-        <a class="nav-extra" hreflang="en" lang="en" href="https://hiroappworks.com/en/consignment-note/">English</a>
+        <a data-lp-language-choice hreflang="en" lang="en" href="https://hiroappworks.com/en/consignment-note/">English</a>
       </nav>
     </div>
   </header>
+  <aside class="wrap lp-language-notice" data-lp-language-notice lang="en" aria-label="English version" hidden>
+    <p><strong>English version available.</strong> <a data-lp-language-choice hreflang="en" href="https://hiroappworks.com/en/consignment-note/">View English site</a></p>
+    <button type="button" aria-label="Close English version notice">×</button>
+  </aside>
 
   <main id="main" tabindex="-1">
     <section class="hero wrap" id="top" aria-labelledby="headline">
@@ -272,7 +278,7 @@
     <div class="wrap footer-inner">
       <p class="screen-note">掲載のアプリ画面は操作例です。画面内のデータと本文の計算例は異なる場合があります。</p>
       <div><a href="https://hiroappworks.com/">Hiro App Works</a><p>Small apps, carefully made.</p></div>
-      <nav aria-label="フッター"><a href="https://hiroappworks.com/support/">サポート</a><a href="https://hiroappworks.com/consignment-note/privacy/">プライバシー</a><a href="https://hiroappworks.com/contact/">お問い合わせ</a><a class="footer-language" hreflang="en" lang="en" href="https://hiroappworks.com/en/consignment-note/">English</a></nav>
+      <nav aria-label="フッター"><a href="https://hiroappworks.com/support/">サポート</a><a href="https://hiroappworks.com/consignment-note/privacy/">プライバシー</a><a href="https://hiroappworks.com/contact/">お問い合わせ</a><a data-lp-language-choice class="footer-language" hreflang="en" lang="en" href="https://hiroappworks.com/en/consignment-note/">English</a></nav>
     </div>
     <div class="wrap"><p class="apple-trademark-credit">Apple、Appleのロゴ、およびiPhoneは、米国およびその他の国で登録されたApple Inc.の商標です。App Storeは、米国およびその他の国々で登録されたApple Inc.のサービスマークです。IOSは米国および他の国々におけるCiscoの商標または登録商標であり、ライセンスにもとづき使用されています。</p></div>
   </footer>
